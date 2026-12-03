@@ -1,20 +1,33 @@
-# Tkcrm Tap
+# tkcrm Homebrew tap
 
-## How do I install packages?
+Formulae for tkcrm tools. Each formula builds from the release's source
+tarball, and pre-built bottles are published for macOS on Apple Silicon and
+for Linux x86_64; other platforms build from source, which needs only the Go
+toolchain that Homebrew installs on its own.
 
-`brew install tkcrm/tap/<package>`
+## Install
 
-You can also run `brew tap tkcrm/tap` and then install by name.
-If a formula and a cask share a name, use `brew install --cask` to select the cask.
-
-Or, in a `brew bundle` `Brewfile`:
-
-```ruby
-tap "tkcrm/tap"
-brew "<formula>"
-cask "<cask>"
+```bash
+brew trust --tap tkcrm/tap
+brew install tkcrm/tap/pgxgen
 ```
 
-## Documentation
+Upgrade with `brew upgrade pgxgen`.
 
-`brew help`, `man brew` or check [Homebrew's documentation](https://docs.brew.sh).
+| Formula | Description |
+| --- | --- |
+| [pgxgen](https://github.com/tkcrm/pgxgen) | Generate Go models and CRUD SQL from PostgreSQL, MySQL and SQLite schemas |
+
+## How a release reaches the tap
+
+1. A `v*` tag in [tkcrm/pgxgen](https://github.com/tkcrm/pgxgen) publishes the
+   GitHub release and opens a pull request here from a `bump/pgxgen-<version>`
+   branch with the new source `url` and `sha256`.
+2. **brew test-bot** (`.github/workflows/tests.yml`) builds and tests the
+   formula and builds the bottles.
+3. When it passes, **brew pr-pull** (`.github/workflows/publish.yml`) uploads
+   the bottles to a `pgxgen-<version>` release of this repository, adds the
+   `bottle do` block to the formula and pushes to `main`.
+
+A pull request from any other branch is tested the same way, but its bottles
+are published only by running **brew pr-pull** by hand with its number.
