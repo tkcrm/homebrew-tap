@@ -1,6 +1,6 @@
 # Publishes the bottles that "brew test-bot" built for a pull request: uploads
 # them to a release of this tap, adds the bottle block to the formula and
-# pushes the result to main.
+# pushes the result to master.
 #
 # It runs on its own once test-bot passes on a version bump that the pgxgen
 # release opened (branch bump/*, in this repository, never a fork), and can be
@@ -21,7 +21,7 @@ on:
 
 permissions: {}
 
-# Two publishes at once would race on main and on the bottle release.
+# Two publishes at once would race on master and on the bottle release.
 concurrency:
   group: pr-pull
   cancel-in-progress: false
@@ -83,4 +83,4 @@ jobs:
       - name: Push commits
         uses: Homebrew/actions/git-try-push@b4c226ae32acab42c7c2c0745ad224a1e9958022 # 2026.11.30.1
         with:
-          branch: main
+          branch: master

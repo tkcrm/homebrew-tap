@@ -27,7 +27,7 @@ Upgrade with `brew upgrade pgxgen`.
    formula and builds the bottles.
 3. When it passes, **brew pr-pull** (`.github/workflows/publish.yml`) uploads
    the bottles to a `pgxgen-<version>` release of this repository, adds the
-   `bottle do` block to the formula and pushes to `main`.
+   `bottle do` block to the formula and pushes to `master`.
 
 A pull request from any other branch is tested the same way, but its bottles
 are published only by running **brew pr-pull** by hand with its number.
