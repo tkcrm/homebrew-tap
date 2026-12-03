@@ -1,8 +1,8 @@
 # tkcrm Homebrew tap
 
 Formulae for tkcrm tools. Each formula builds from the release's source
-tarball, and pre-built bottles are published for macOS on Apple Silicon and
-for Linux x86_64; other platforms build from source, which needs only the Go
+tarball, and pre-built bottles are published for macOS 15 and newer on Apple
+Silicon and for Linux x86_64; other platforms build from source, which needs only the Go
 toolchain that Homebrew installs on its own.
 
 ## Install
