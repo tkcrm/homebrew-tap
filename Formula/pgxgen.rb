@@ -6,6 +6,12 @@ class Pgxgen < Formula
   license "MIT"
   head "https://github.com/tkcrm/pgxgen.git", branch: "master"
 
+  bottle do
+    root_url "https://github.com/tkcrm/homebrew-tap/releases/download/pgxgen-0.5.11"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "80cee697d3d1a3660c4d8a0f85be6606dce0619e7cbdd5f1865547310931d0af"
+    sha256 cellar: :any,                 x86_64_linux: "5f7dce587911bbd7d84bec1a288176d403bd6bc354ac975d208d929809bba776"
+  end
+
   depends_on "go" => :build
 
   def install
