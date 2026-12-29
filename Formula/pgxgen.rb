@@ -1,8 +1,8 @@
 class Pgxgen < Formula
   desc "Generate Go models and CRUD SQL from PostgreSQL, MySQL and SQLite schemas"
   homepage "https://github.com/tkcrm/pgxgen"
-  url "https://github.com/tkcrm/pgxgen/archive/refs/tags/v0.6.0.tar.gz"
-  sha256 "f7801e22ecab71eeba050670f61e5b1e556cb129200b219b2e6ebf7f3a32b929"
+  url "https://github.com/tkcrm/pgxgen/archive/refs/tags/v0.6.1.tar.gz"
+  sha256 "d1a4bb08b52f1d290495d742d7d45a2038eba81434bd660622dad8d97aefb9b9"
   license "MIT"
   head "https://github.com/tkcrm/pgxgen.git", branch: "master"
 
