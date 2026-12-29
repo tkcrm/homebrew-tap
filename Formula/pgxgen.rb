@@ -7,9 +7,9 @@ class Pgxgen < Formula
   head "https://github.com/tkcrm/pgxgen.git", branch: "master"
 
   bottle do
-    root_url "https://github.com/tkcrm/homebrew-tap/releases/download/pgxgen-0.6.0"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "fa654475ef747e0aacae27e45dbd563752dbcfaaf165a13259aa4244313c6cf3"
-    sha256 cellar: :any,                 x86_64_linux:  "067a6074d70f95f198f25fedd3ad4f60aa82e96eab0e1df86e16f72d9aa730b9"
+    root_url "https://github.com/tkcrm/homebrew-tap/releases/download/pgxgen-0.6.1"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "d61893cb92400f04a70940d845808481905688eda6bc3e6892e32a6bfceb5a0d"
+    sha256 cellar: :any,                 x86_64_linux:  "cefd2e30312b960ff7eb68e9fe4b2f8165ce7a16ab3010ee1c991dd564320fa3"
   end
 
   depends_on "go" => :build
